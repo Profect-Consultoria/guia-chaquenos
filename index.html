@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guia da marca Chaqueños</title>
+<meta name="claude:search" content="Guia de marca de uma empresa de serviços agropecuários com drone. Página de rolagem em tons de verde com o conceito do símbolo, versões do logo para baixar, paleta de cores, tipografia, regras de uso e aplicações em mockups. Também chamado de manual de identidade visual ou brandbook.">
+<meta name="description" content="Guia da marca Chaqueños Soluções Agropecuárias: símbolo, versões do logo, cores, tipografia e arquivos para download.">
+<link rel="icon" href="assets/logos/chaquenos-avatar-fundo-verde-mata.svg">
+<style>
+@font-face{font-family:'Exo 2 SB';src:url(assets/fonts/exo2-semibold.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Exo 2 XL';src:url(assets/fonts/exo2-extralight.woff2) format('woff2');font-weight:200;font-display:swap}
+:root{--ink:#062c00;--ink-deep:#041f00;--surface:#0b3905;--surface-2:#124a06;--line:rgba(180,229,170,.18);--paper:#fff;--lichen:#b4e5aa;--muted:rgba(255,255,255,.7);--accent:#48ab33;--lav:#155b00;--graf:#101820;--title:'Exo 2 SB','Exo 2',ui-sans-serif,system-ui,sans-serif;--text:'Exo 2 XL','Exo 2',ui-sans-serif,system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.1,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--ink)}
+body{font-family:var(--text);font-weight:200;color:var(--paper);background:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--title);font-weight:600}
+b,strong{font-family:var(--title);font-weight:600}
+a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}
+h1,h2,h3,.split{text-wrap:balance}p{text-wrap:pretty}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+section{padding:112px 0}.alt{background:var(--ink-deep)}
+.hero-h{font-size:clamp(52px,8.6vw,138px);line-height:.98;letter-spacing:-.025em}
+.d{font-size:clamp(40px,5.8vw,84px);line-height:1.04;letter-spacing:-.02em}
+.h{font-size:clamp(34px,4.2vw,56px);line-height:1.08;letter-spacing:-.012em}
+.hs{font-size:clamp(24px,2.6vw,34px);line-height:1.2}
+.sub{font-size:24px;line-height:1.35}.blg{font-size:22px;line-height:1.45}.b{font-size:19px;line-height:1.55}
+.lbl{font-family:var(--title);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;line-height:1.3;color:var(--lichen)}
+.muted{color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:9999px;padding:6px 14px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;flex:none}
+.tag{display:flex;align-items:center;gap:10px;margin-bottom:24px;flex-wrap:wrap}
+.card{background:var(--surface);border-radius:20px;padding:40px;min-width:0}.card.line{background:transparent;border:1px solid var(--line)}
+.grid{display:grid;gap:20px}.grid>*{min-width:0}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.arrow{width:44px;height:44px;border-radius:999px;background:var(--accent);display:inline-flex;align-items:center;justify-content:center;color:var(--ink);flex:none;transition:background .3s var(--ease)}
+.arrow svg{width:18px;height:18px;transition:transform .35s var(--ease)}a:hover .arrow svg{transform:translateY(3px)}
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:24px 0;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--title);font-weight:600;letter-spacing:.06em;font-size:15px}
+.brand img{width:54px}
+.links{display:flex;gap:8px;align-items:center}
+.links a.pill{font-family:var(--title);font-weight:600;font-size:13px;letter-spacing:.06em;transition:background .3s,border-color .3s,color .3s}
+.links a.pill:hover,.links a.pill.on{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:var(--ink);border-radius:999px;padding:11px 20px;font-family:var(--title);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.progress{position:fixed;left:0;top:0;height:3px;width:0;background:var(--accent);z-index:50}
+.hero{padding:16px 0 96px;min-height:96vh;display:flex;flex-direction:column}
+.hero .top{margin-top:56px;max-width:1100px}
+.hero .bottom{margin-top:auto;padding-top:72px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end}
+.band{background:var(--accent);color:var(--ink);padding:120px 0}.band .lbl{color:var(--ink)}.band .dot{background:var(--ink)}.band .pill{border-color:rgba(6,44,0,.3)}
+.hair{height:1px;background:var(--line);width:100%}
+/* símbolo construído */
+.sym{width:100%;height:auto;overflow:visible}
+.sym .pc{fill:transparent;stroke:var(--accent);stroke-width:2.4;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s var(--ease),fill .7s var(--ease)}
+.sym .pc.ch{stroke:var(--lichen)}
+.sym.in .pc{stroke-dashoffset:0}
+.sym.in .pc{fill:var(--accent);transition-delay:0s,1.45s}
+.sym.in .pc.ch{fill:#fff}
+.sym .an{fill:var(--ink);stroke:var(--lichen);stroke-width:1.6;opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(0);transition:opacity .35s var(--ease),transform .45s cubic-bezier(.3,1.6,.5,1)}
+.sym.in .an{opacity:1;transform:scale(1)}
+.sym.in.done .an{opacity:0;transition-delay:0s!important;transition-duration:.6s}
+.sym .bb{fill:none;stroke:var(--lichen);stroke-opacity:.45;stroke-dasharray:8 6;stroke-width:1.2;opacity:0;transition:opacity .6s var(--ease)}
+.sym.in .bb{opacity:1;transition-delay:.3s}.sym.in.done .bb{opacity:0;transition-delay:0s}
+/* logos */
+.logo-box{border-radius:20px;overflow:hidden;background:#d9dcd6;aspect-ratio:1/1;position:relative}
+.logo-box img{width:100%;height:100%;object-fit:cover}
+.logo-box.tr{background:#eef1ec}
+.vcard{display:flex;flex-direction:column;gap:14px}
+.vcard .meta{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.dl{display:flex;gap:6px;flex:none}
+.dl a{font-family:var(--title);font-weight:600;font-size:11px;letter-spacing:.1em;border:1px solid var(--line);border-radius:999px;padding:5px 10px;transition:background .3s,color .3s}
+.dl a:hover{background:var(--accent);color:var(--ink);border-color:var(--accent)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:40px 0 28px}
+.filters button{font:600 13px var(--title);letter-spacing:.06em;color:var(--paper);background:transparent;border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;transition:background .3s,color .3s}
+.filters button.on,.filters button:hover{background:var(--accent);color:var(--ink);border-color:var(--accent)}
+.vcard.hide{display:none}
+/* anatomia */
+.anat{position:relative;border-radius:24px;overflow:hidden;background:var(--ink-deep);border:1px solid var(--line)}
+.anat{aspect-ratio:16/8}.anat img{width:100%;height:100%;object-fit:cover}
+.anat .mk{position:absolute;display:flex;align-items:center;gap:10px}
+.anat .mk i{display:block;height:1px;background:var(--lichen);width:60px}
+.prot{position:relative;padding:0;border-radius:24px;background:#eef1ec;overflow:hidden}
+/* cores */
+.sw{border-radius:20px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;min-height:300px;border:1px solid var(--line);transition:transform .5s var(--ease)}
+.sw:hover{transform:translateY(-4px)}
+.sw .c{flex:1;min-height:170px;position:relative}
+.sw .c span{position:absolute;right:16px;top:14px;font:600 11px var(--title);letter-spacing:.1em;padding:5px 10px;border-radius:999px;background:rgba(0,0,0,.25);color:#fff;opacity:0;transition:opacity .3s}
+.sw:hover .c span{opacity:1}
+.sw .i{padding:20px 22px;background:var(--surface)}
+.sw .i h4{font-size:20px;margin-bottom:8px}
+.sw .i p{font-size:15px;line-height:1.6;color:var(--muted)}
+.ratio{display:flex;height:84px;border-radius:16px;overflow:hidden;margin-top:28px;border:1px solid var(--line)}
+.ratio div{display:flex;align-items:flex-end;padding:12px 14px;font:600 12px var(--title);letter-spacing:.08em}
+/* tipografia */
+.spec{font-size:clamp(120px,16vw,240px);line-height:.85;letter-spacing:-.03em}
+.alpha{font-size:clamp(20px,2.2vw,28px);line-height:1.5;word-break:break-all}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,30px);background:var(--accent);color:var(--ink);font:600 13px var(--title);letter-spacing:.08em;padding:12px 20px;border-radius:999px;opacity:0;transition:opacity .3s,transform .4s var(--ease);z-index:60;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+/* usos */
+.use{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+.use .v{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.use .v img{width:78%}
+.use .t{padding:16px 18px;display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.5}
+.use .t b{font-size:12px;letter-spacing:.1em;text-transform:uppercase;flex:none;padding-top:2px}
+.ok b{color:var(--accent)}.no b{color:#ff8a7a}
+.no .v{position:relative}.no .v:after{content:'';position:absolute;inset:0;background:linear-gradient(to top right,transparent calc(50% - 1.5px),rgba(255,120,100,.85) calc(50% - 1.5px),rgba(255,120,100,.85) calc(50% + 1.5px),transparent calc(50% + 1.5px))}
+/* aplicações */
+.img{border-radius:20px;overflow:hidden;position:relative;min-height:420px}
+.img img,.img video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.apps{display:grid;grid-template-columns:1.25fr 1fr;gap:20px}
+.apps .col{display:grid;gap:20px;grid-template-rows:1fr 1fr}
+.apps .tall{min-height:860px}
+.motion{display:grid;grid-template-columns:.7fr 1fr;gap:56px;align-items:center;margin-top:96px}
+.motion .img{min-height:0;aspect-ratio:9/16;max-width:420px;width:100%}
+/* downloads */
+.dcard{display:flex;flex-direction:column;justify-content:space-between;gap:36px;min-height:300px;transition:border-color .3s,background .3s}
+.dcard:hover{border-color:var(--accent)}
+.dbtn{display:flex;align-items:center;justify-content:space-between;gap:16px;border-radius:999px;padding:8px 8px 8px 22px;font:600 13px var(--title);letter-spacing:.08em;text-transform:uppercase;background:var(--accent);color:var(--ink)}
+.dbtn .arrow{background:var(--ink);color:var(--accent)}
+.dcard.main{background:var(--accent);color:var(--ink);border:none}.dcard.main .lbl{color:var(--ink)}.dcard.main .muted{color:rgba(6,44,0,.75)}
+.dcard.main .dbtn{background:var(--ink);color:#fff}.dcard.main .dbtn .arrow{background:var(--accent);color:var(--ink)}
+footer{background:#020f00;padding:72px 0 48px}
+/* animações */
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+.w>span{display:inline-block;transform:translateY(105%);transition:transform 1s var(--ease)}.split.in .w>span{transform:none}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}.reveal.in{opacity:1;transform:none}
+.draw{transform:scaleX(0);transform-origin:left;transition:transform 1.3s var(--ease)}.draw.in{transform:scaleX(1)}
+.clip{clip-path:inset(10% round 20px);transition:clip-path 1.4s var(--ease)}.clip.in{clip-path:inset(0 round 20px)}
+@media (prefers-reduced-motion:reduce){.w>span,.reveal,.draw,.clip,.sym .pc,.sym .an{transition:none!important}html{scroll-behavior:auto}}
+@media (max-width:980px){section{padding:80px 0}.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}.links a.pill{display:none}.hero .bottom{grid-template-columns:1fr}.apps{grid-template-columns:1fr}.apps .tall{min-height:520px}.motion{grid-template-columns:1fr;gap:40px}}
+@media (max-width:640px){.wrap{padding:0 20px}.g2,.g3,.g4{grid-template-columns:1fr}.g3.keep2,.g4.keep2{grid-template-columns:repeat(2,1fr);gap:12px}.keep2 .vcard .meta{flex-direction:column}.keep2 .vcard .b{font-size:15px}.use .t{font-size:13px;padding:12px}.anat{aspect-ratio:4/3}.card{padding:26px}.img{min-height:300px}.apps .tall{min-height:420px}.brand span{display:none}.cta{padding:10px 16px}.anat .mk{display:none}.sw{min-height:240px}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="wrap" id="topo">
+  <nav class="navbar">
+    <a href="#topo" class="brand"><img src="assets/logos/chaquenos-simbolo-fundo-transparente.svg" alt="Símbolo Chaqueños" style="width:64px;margin:-20px 0"><span>CHAQUEÑOS</span></a>
+    <div class="links">
+      <a class="pill" href="#marca">Marca</a>
+      <a class="pill" href="#logo">Logo</a>
+      <a class="pill" href="#versoes">Versões</a>
+      <a class="pill" href="#cores">Cores</a>
+      <a class="pill" href="#tipografia">Tipografia</a>
+      <a class="pill" href="#aplicacoes">Aplicações</a>
+      <a class="cta" href="#downloads">Baixar materiais</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section class="hero wrap" style="padding-top:0">
+  <div class="top">
+    <div class="tag reveal"><span class="dot"></span><span class="lbl">Guia de marca · Chaqueños Soluções Agropecuárias</span></div>
+    <h1 class="hero-h split">Guia da marca Chaqueños.</h1>
+  </div>
+  <div class="bottom">
+    <svg class="sym" id="heroSym" viewBox="40 370 1000 340" aria-label="Símbolo Chaqueños">
+      <rect class="bb" x="50" y="378" width="980" height="322" rx="2"/>
+      <polygon class="pc" pathLength="1" points="301.34 415.93 300.78 420.25 291.62 427.55 67 412.56 62.09 409.45 57.58 394.33 62.68 391.87 280.82 391.93 301.34 415.93"/>
+      <polygon class="pc" pathLength="1" points="1022.42 394.33 1015.16 412.24 812.14 426.9 790.54 428.13 778.1 418.09 799.18 391.93 1017.32 391.87 1022.42 394.33"/>
+      <polygon class="pc" pathLength="1" points="920.13 447.61 853.18 598.37 829.42 605.91 825.88 603.83 840.35 532.56 838.06 526.92 717.11 527.14 602.98 681.59 598.32 686.86 591.84 688.13 481.68 686.86 360.73 526.51 241.94 526.92 239.65 532.56 254.12 603.83 250.58 605.91 226.82 598.37 159.87 447.61 220.17 452.65 227.04 469.92 231.14 472.58 352.09 473.27 498.96 601.93 501.53 605.99 502.44 640.55 540 662.08 577.56 640.55 578.47 605.99 581.04 601.93 727.91 473.27 848.86 472.58 852.96 469.92 859.83 452.65 920.13 447.61"/>
+      <polygon class="pc ch" pathLength="1" points="726.13 439.69 725.7 444.01 542.16 604.76 536.74 603.83 354.3 444.01 353.87 439.69 378.01 441.26 540 522.41 701.99 441.26 726.13 439.69"/>
+      <g class="anchors"></g>
+    </svg>
+    <div class="reveal">
+      <p class="blg muted">Soluções agropecuárias com drone, no Brasil e no Paraguai. Este guia reúne o conceito do símbolo, as versões do logo, as cores e a tipografia, com todos os arquivos prontos para baixar no fim da página.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="marca">
+  <div class="wrap">
+    <div class="tag"><span class="pill lbl">01 / 07</span><span class="lbl">A marca</span></div>
+    <h2 class="d split">Um drone visto de&nbsp;frente.</h2>
+    <div class="grid g2" style="margin-top:56px;gap:56px">
+      <div class="reveal"><p class="blg">O símbolo desenha o drone de aplicação como quem o vê chegando: as hélices abertas no alto, os braços que descem até o corpo e, no centro, um V que aponta para baixo, para a lavoura, onde o trabalho acontece.</p></div>
+      <div class="reveal"><p class="blg muted">O nome vem do Chaco e carrega a origem de quem atende dos dois lados da fronteira. Por isso a assinatura pode trazer Brasil e Paraguay, em texto ou com as bandeiras, conforme o lugar onde a marca vai aparecer.</p></div>
+    </div>
+    <div class="grid g3" style="margin-top:72px">
+      <div class="card line reveal"><span class="lbl">Símbolo</span><h3 class="hs" style="margin-top:18px">Hélices, braços e o V.</h3><p class="b muted" style="margin-top:14px">Formas retas e cortes em diagonal, que dão a ideia de máquina precisa e de movimento.</p></div>
+      <div class="card line reveal"><span class="lbl">Logotipo</span><h3 class="hs" style="margin-top:18px">Itálico e pesado.</h3><p class="b muted" style="margin-top:14px">Letras inclinadas para a frente, como o drone em voo, com o til do Ñ em verde marcando a origem do nome.</p></div>
+      <div class="card line reveal"><span class="lbl">Cor</span><h3 class="hs" style="margin-top:18px">Uma família de verdes.</h3><p class="b muted" style="margin-top:14px">Do verde vivo da lavoura ao verde quase preto da mata, todos na mesma família.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="tag"><span class="dot"></span><span class="lbl">A assinatura em uma frase</span></div>
+    <h2 class="d split">Drone, campo e fronteira em uma só&nbsp;marca.</h2>
+  </div>
+</section>
+
+<section id="logo">
+  <div class="wrap">
+    <div class="tag"><span class="pill lbl">02 / 07</span><span class="lbl">Logotipo</span></div>
+    <h2 class="d split">Três partes, uma&nbsp;assinatura.</h2>
+    <div class="anat clip" style="margin-top:56px">
+      <img src="assets/logos/chaquenos-assinatura-fundo-verde-mata.svg" alt="Assinatura principal Chaqueños">
+    </div>
+    <div class="grid g3 legend" style="margin-top:28px">
+      <div class="reveal"><span class="lbl">1 · Símbolo</span><p class="b muted" style="margin-top:10px">O drone visto de frente. Pode aparecer sozinho em avatar, ícone, bordado pequeno e carimbo.</p></div>
+      <div class="reveal"><span class="lbl">2 · Logotipo</span><p class="b muted" style="margin-top:10px">CHAQUEÑOS desenhado em itálico pesado, com o til do Ñ em verde. Não deve ser redigitado em outra fonte.</p></div>
+      <div class="reveal"><span class="lbl">3 · Descritor</span><p class="b muted" style="margin-top:10px">Soluções Agropecuárias, em Exo 2 SemiBold. Pode vir acompanhado de Brasil | Paraguay, das bandeiras ou do WhatsApp.</p></div>
+    </div>
+    <div class="grid g2" style="margin-top:72px;gap:40px">
+      <div class="reveal">
+        <span class="lbl">Área de proteção</span>
+        <h3 class="hs" style="margin-top:16px">Espaço livre ao&nbsp;redor.</h3>
+        <p class="b muted" style="margin-top:14px">A medida de referência é a altura da letra C do logotipo. Esse espaço fica livre em todos os lados da assinatura: nenhum texto, foto ou borda deve entrar nele.</p>
+        <div class="prot" style="margin-top:28px">
+          <svg viewBox="-90 250 1260 620" width="100%" aria-label="Área de proteção da assinatura">
+            <rect x="-90" y="250" width="1260" height="620" fill="#eef1ec"/>
+            <rect x="-53" y="284" width="1176" height="554" fill="rgba(72,171,51,.08)" stroke="#48ab33" stroke-dasharray="10 8" stroke-width="2"/>
+            <rect x="60" y="397" width="950" height="328" fill="#eef1ec"/>
+            <image href="assets/logos/chaquenos-assinatura-fundo-transparente.svg" x="0" y="0" width="1080" height="1080"/>
+            <g stroke="#48ab33" stroke-width="2"><path d="M-30 284V397M-38 284h16M-38 397h16"/><path d="M60 870V870"/><path d="M1010 760h113M1010 752v16M1123 752v16"/></g>
+            <g fill="#48ab33" font-family="Exo 2 SB,sans-serif" font-size="30" font-weight="600"><text x="-74" y="350">x</text><text x="1056" y="800">x</text></g>
+          </svg>
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="lbl">Redução mínima</span>
+        <h3 class="hs" style="margin-top:16px">Legível em qualquer&nbsp;tamanho.</h3>
+        <p class="b muted" style="margin-top:14px">Abaixo destas medidas o descritor deixa de ser lido. Para aplicações menores, como ícones e bordados pequenos, o certo é usar só o símbolo.</p>
+        <div class="grid g2" style="margin-top:28px">
+          <div class="card"><span class="lbl">Assinatura</span><p class="h" style="margin-top:14px">35 mm</p><p class="b muted">ou 140 px de largura</p></div>
+          <div class="card"><span class="lbl">Símbolo</span><p class="h" style="margin-top:14px">10 mm</p><p class="b muted">ou 32 px de largura</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="versoes">
+  <div class="wrap">
+    <div class="tag"><span class="pill lbl">03 / 07</span><span class="lbl">Versões</span></div>
+    <h2 class="d split">Uma versão para cada&nbsp;uso.</h2>
+    <p class="blg muted reveal" style="max-width:760px;margin-top:24px">A assinatura simples é a principal. As versões com Brasil e Paraguay, com bandeiras ou com o WhatsApp entram onde essa informação ajuda: uniforme, veículo, cartão e materiais de venda. Cada arquivo pode ser baixado em SVG (vetor, para gráfica) ou PNG (para redes e documentos).</p>
+    <div class="filters" id="filters">
+      <button class="on" data-f="all">Todas</button>
+      <button data-f="principal">Principal</button>
+      <button data-f="brasil-paraguay">Brasil | Paraguay</button>
+      <button data-f="bandeiras">Bandeiras</button>
+      <button data-f="whatsapp">WhatsApp</button>
+      <button data-f="simbolo">Símbolo e avatar</button>
+    </div>
+    <div class="grid g4 keep2" id="versions"></div>
+  </div>
+</section>
+
+<section id="cores">
+  <div class="wrap">
+    <div class="tag"><span class="pill lbl">04 / 07</span><span class="lbl">Cores</span></div>
+    <h2 class="d split">Do broto à&nbsp;mata.</h2>
+    <p class="blg muted reveal" style="max-width:760px;margin-top:24px">O verde principal identifica a marca à distância. Os verdes escuros sustentam os fundos e o grafite assina os textos sobre fundos claros. Um clique em qualquer cor copia o código.</p>
+    <div class="grid g3" style="margin-top:56px" id="swatches"></div>
+    <div class="reveal">
+      <div class="ratio">
+        <div style="flex:61.8;background:#062c00;color:#b4e5aa">Verde Mata</div>
+        <div style="flex:23.6;background:#155b00;color:#fff">Lavoura</div>
+        <div style="flex:9;background:#48ab33;color:#062c00">Principal</div>
+        <div style="flex:5.6;background:#fff;color:#062c00"></div>
+      </div>
+      <p class="b muted" style="margin-top:14px">Proporção de uso sugerida em peças da marca: fundos escuros na maior parte, o verde principal como destaque.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="tipografia">
+  <div class="wrap">
+    <div class="tag"><span class="pill lbl">05 / 07</span><span class="lbl">Tipografia</span></div>
+    <h2 class="d split">Exo 2, em dois&nbsp;pesos.</h2>
+    <div class="grid g2" style="margin-top:56px">
+      <div class="card reveal">
+        <div class="meta" style="display:flex;justify-content:space-between;gap:12px"><span class="lbl">Títulos</span><span class="lbl muted">Exo 2 SemiBold</span></div>
+        <p class="spec" style="font-family:var(--title);font-weight:600;margin-top:28px">Aa</p>
+        <p class="alpha" style="font-family:var(--title);font-weight:600;margin-top:28px">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ abcdefghijklmnñopqrstuvwxyz 0123456789 ÁÉÍÓÚÃÕÇ</p>
+        <p class="b muted" style="margin-top:20px">Para títulos, chamadas, nomes de serviço e o descritor da marca.</p>
+      </div>
+      <div class="card reveal">
+        <div class="meta" style="display:flex;justify-content:space-between;gap:12px"><span class="lbl">Texto corrido</span><span class="lbl muted">Exo 2 ExtraLight</span></div>
+        <p class="spec" style="font-family:var(--text);font-weight:200;margin-top:28px">Aa</p>
+        <p class="alpha" style="font-family:var(--text);font-weight:200;margin-top:28px">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ abcdefghijklmnñopqrstuvwxyz 0123456789 ÁÉÍÓÚÃÕÇ</p>
+        <p class="b muted" style="margin-top:20px">Para parágrafos e textos longos. Por ser um peso fino, funciona melhor a partir de 12 pt no impresso e 16 px na tela, sempre com bom contraste.</p>
+      </div>
+    </div>
+    <div class="card line reveal" style="margin-top:20px">
+      <span class="lbl">Exemplo de uso</span>
+      <h3 class="h" style="margin-top:20px">Pulverização com drone em lavoura e&nbsp;pasto.</h3>
+      <p class="blg muted" style="margin-top:16px;max-width:760px">Atendimento no Brasil e no Paraguai, com equipe própria e equipamento de aplicação de precisão.</p>
+      <a class="dbtn" href="downloads/chaquenos-tipografia-exo2.zip" download style="max-width:380px;margin-top:32px"><span>Baixar a tipografia</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v15M5 12l7 7 7-7"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<section id="usos">
+  <div class="wrap">
+    <div class="tag"><span class="pill lbl">06 / 07</span><span class="lbl">Uso correto</span></div>
+    <h2 class="d split">O que preserva a&nbsp;marca.</h2>
+    <div class="grid g4 keep2" style="margin-top:56px">
+      <div class="use ok reveal"><div class="v" style="background:#062c00"><img src="assets/logos/chaquenos-assinatura-fundo-verde-mata.svg" alt="Uso correto sobre verde escuro" style="width:100%"></div><div class="t"><b>Sim</b><span>Versão clara sobre os verdes escuros da paleta.</span></div></div>
+      <div class="use ok reveal"><div class="v" style="background:#eef1ec"><img src="assets/logos/chaquenos-assinatura-fundo-transparente.svg" alt="Uso correto sobre fundo claro"></div><div class="t"><b>Sim</b><span>Versão escura sobre fundos claros e brancos.</span></div></div>
+      <div class="use no reveal"><div class="v" style="background:#eef1ec"><img src="assets/logos/chaquenos-assinatura-fundo-transparente.svg" alt="Uso incorreto: logo distorcido" style="transform:scaleX(1.35) scaleY(.8)"></div><div class="t"><b>Não</b><span>Esticar, achatar ou distorcer a assinatura.</span></div></div>
+      <div class="use no reveal"><div class="v" style="background:#eef1ec"><img src="assets/logos/chaquenos-assinatura-fundo-transparente.svg" alt="Uso incorreto: cores trocadas" style="filter:hue-rotate(150deg) saturate(1.6)"></div><div class="t"><b>Não</b><span>Trocar as cores por outras fora da paleta.</span></div></div>
+      <div class="use no reveal"><div class="v" style="background:#eef1ec"><img src="assets/logos/chaquenos-assinatura-fundo-transparente.svg" alt="Uso incorreto: logo girado" style="transform:rotate(-12deg)"></div><div class="t"><b>Não</b><span>Girar ou inclinar além do itálico original.</span></div></div>
+      <div class="use no reveal"><div class="v" style="background:#eef1ec"><img src="assets/logos/chaquenos-assinatura-fundo-transparente.svg" alt="Uso incorreto: sombra" style="filter:drop-shadow(10px 12px 6px rgba(0,0,0,.55))"></div><div class="t"><b>Não</b><span>Aplicar sombra, brilho, contorno ou outros efeitos.</span></div></div>
+      <div class="use no reveal"><div class="v" style="background:url(assets/img/s10.jpg) center/cover"><img src="assets/logos/chaquenos-assinatura-fundo-transparente.svg" alt="Uso incorreto: baixo contraste sobre foto"></div><div class="t"><b>Não</b><span>Usar sobre fotos sem contraste suficiente.</span></div></div>
+      <div class="use no reveal"><div class="v" style="background:#eef1ec"><img src="assets/logos/chaquenos-assinatura-fundo-transparente.svg" alt="Uso incorreto: elementos rearranjados" style="clip-path:inset(30% 0 0 0);transform:translateY(-10%)"></div><div class="t"><b>Não</b><span>Separar o símbolo ou rearranjar as partes da assinatura.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="aplicacoes">
+  <div class="wrap">
+    <div class="tag"><span class="pill lbl">07 / 07</span><span class="lbl">Aplicações</span></div>
+    <h2 class="d split">A marca no&nbsp;campo.</h2>
+    <div class="apps" style="margin-top:56px">
+      <div class="img clip tall"><img src="assets/img/operador.jpg" alt="Operador com uniforme Chaqueños pilotando drone agrícola" loading="lazy" style="object-position:62% 50%"></div>
+      <div class="col">
+        <div class="img clip"><img src="assets/img/s10.jpg" alt="Caminhonete com adesivo Chaqueños e drone de aplicação" loading="lazy"></div>
+        <div class="img clip"><img src="assets/img/chapeu.jpg" alt="Chapéu com faixa de couro gravada com a marca Chaqueños" loading="lazy" style="object-position:50% 62%"></div>
+      </div>
+    </div>
+    <div class="motion">
+      <div class="img clip"><video src="assets/img/chaquenos-motion.mp4" poster="assets/img/motion-poster.jpg" muted loop playsinline preload="metadata" id="mv"></video></div>
+      <div class="reveal">
+        <span class="lbl">Motion da marca</span>
+        <h3 class="h" style="margin-top:18px">A marca construída ponto a&nbsp;ponto.</h3>
+        <p class="blg muted" style="margin-top:18px">O vídeo mostra o símbolo e o logotipo sendo desenhados a partir dos pontos de âncora do vetor, a paleta e as primeiras aplicações. Formato vertical, pronto para Reels e Status.</p>
+        <a class="dbtn" href="assets/img/chaquenos-motion.mp4" download="Chaquenos motion.mp4" style="max-width:380px;margin-top:32px"><span>Baixar o vídeo</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v15M5 12l7 7 7-7"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="downloads">
+  <div class="wrap">
+    <div class="tag"><span class="dot"></span><span class="lbl">Downloads</span></div>
+    <h2 class="d split">Todos os arquivos da&nbsp;marca.</h2>
+    <div class="grid g2" style="margin-top:56px">
+      <div class="card dcard main reveal">
+        <div><span class="lbl">Pacote completo · 2,6 MB</span><h3 class="h" style="margin-top:18px">Logos e&nbsp;tipografia.</h3><p class="b muted" style="margin-top:14px">As 23 versões em SVG e PNG, mais a fonte Exo 2 nos dois pesos da marca.</p></div>
+        <a class="dbtn" href="downloads/chaquenos-pacote-completo.zip" download><span>Baixar tudo</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v15M5 12l7 7 7-7"/></svg></span></a>
+      </div>
+      <div class="grid" style="gap:20px">
+        <div class="card line dcard reveal" style="min-height:0;gap:24px">
+          <div><span class="lbl">SVG · 0,3 MB</span><h3 class="hs" style="margin-top:12px">Logos em vetor, para&nbsp;gráfica.</h3></div>
+          <a class="dbtn" href="downloads/chaquenos-logos-svg.zip" download><span>Baixar SVG</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v15M5 12l7 7 7-7"/></svg></span></a>
+        </div>
+        <div class="card line dcard reveal" style="min-height:0;gap:24px">
+          <div><span class="lbl">PNG · 2 MB</span><h3 class="hs" style="margin-top:12px">Logos em imagem, para redes e&nbsp;documentos.</h3></div>
+          <a class="dbtn" href="downloads/chaquenos-logos-png.zip" download><span>Baixar PNG</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v15M5 12l7 7 7-7"/></svg></span></a>
+        </div>
+        <div class="card line dcard reveal" style="min-height:0;gap:24px">
+          <div><span class="lbl">TTF · 0,3 MB</span><h3 class="hs" style="margin-top:12px">Tipografia Exo 2, títulos e&nbsp;texto.</h3></div>
+          <a class="dbtn" href="downloads/chaquenos-tipografia-exo2.zip" download><span>Baixar fontes</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v15M5 12l7 7 7-7"/></svg></span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap">
+    <div><img src="assets/logos/chaquenos-simbolo-fundo-verde-mata.svg" alt="Chaqueños" style="width:120px;border-radius:12px"><p class="lbl" style="margin-top:20px">Chaqueños Soluções Agropecuárias · Brasil | Paraguay</p></div>
+    <p class="b muted">Guia de marca desenvolvido pela Profect Branding, Naviraí, MS.</p>
+  </div>
+</footer>
+<div class="toast" id="toast">Código copiado</div>
+
+<script>
+(function(){
+  // versões
+  var V=[
+    ['chaquenos-assinatura-fundo-verde-mata','Principal sobre Verde Mata','principal'],
+    ['chaquenos-assinatura-fundo-transparente','Principal, fundo transparente','principal tr'],
+    ['chaquenos-assinatura-fundo-verde-chaquenos','Principal sobre Verde Chaqueños','principal'],
+    ['chaquenos-assinatura-fundo-verde-lavoura','Principal sobre Verde Lavoura','principal'],
+    ['chaquenos-assinatura-brasil-paraguay-fundo-verde-mata','Brasil | Paraguay sobre Verde Mata','brasil-paraguay'],
+    ['chaquenos-assinatura-brasil-paraguay-fundo-transparente','Brasil | Paraguay, fundo transparente','brasil-paraguay tr'],
+    ['chaquenos-assinatura-brasil-paraguay-fundo-verde-chaquenos','Brasil | Paraguay sobre Verde Chaqueños','brasil-paraguay'],
+    ['chaquenos-assinatura-brasil-paraguay-fundo-verde-lavoura','Brasil | Paraguay sobre Verde Lavoura','brasil-paraguay'],
+    ['chaquenos-assinatura-bandeiras-fundo-verde-mata','Bandeiras sobre Verde Mata','bandeiras'],
+    ['chaquenos-assinatura-bandeiras-fundo-transparente','Bandeiras, fundo transparente','bandeiras tr'],
+    ['chaquenos-assinatura-bandeiras-fundo-verde-chaquenos','Bandeiras sobre Verde Chaqueños','bandeiras'],
+    ['chaquenos-assinatura-bandeiras-fundo-verde-lavoura','Bandeiras sobre Verde Lavoura','bandeiras'],
+    ['chaquenos-assinatura-whatsapp-fundo-verde-mata','WhatsApp sobre Verde Mata','whatsapp'],
+    ['chaquenos-assinatura-whatsapp-fundo-transparente','WhatsApp, fundo transparente','whatsapp tr'],
+    ['chaquenos-assinatura-whatsapp-fundo-verde-chaquenos','WhatsApp sobre Verde Chaqueños','whatsapp'],
+    ['chaquenos-assinatura-whatsapp-fundo-verde-lavoura','WhatsApp sobre Verde Lavoura','whatsapp'],
+    ['chaquenos-simbolo-fundo-verde-mata','Símbolo sobre Verde Mata','simbolo'],
+    ['chaquenos-simbolo-fundo-transparente','Símbolo, fundo transparente','simbolo tr'],
+    ['chaquenos-simbolo-fundo-verde-chaquenos','Símbolo sobre Verde Chaqueños','simbolo'],
+    ['chaquenos-simbolo-fundo-verde-lavoura','Símbolo sobre Verde Lavoura','simbolo'],
+    ['chaquenos-avatar-fundo-verde-mata','Avatar redondo, Verde Mata','simbolo'],
+    ['chaquenos-avatar-fundo-verde-chaquenos','Avatar redondo, Verde Chaqueños','simbolo'],
+    ['chaquenos-avatar-fundo-verde-lavoura','Avatar redondo, Verde Lavoura','simbolo']
+  ];
+  var box=document.getElementById('versions');
+  box.innerHTML=V.map(function(v){var tr=v[2].indexOf('tr')>-1;return '<div class="vcard reveal" data-k="'+v[2]+'"><div class="logo-box'+(tr?' tr':'')+'"><img loading="lazy" src="assets/logos/'+v[0]+'.svg" alt="'+v[1]+'"></div><div class="meta"><p class="b">'+v[1]+'</p><div class="dl"><a href="assets/logos/'+v[0]+'.svg" download>SVG</a><a href="assets/png/'+v[0]+'.png" download>PNG</a></div></div></div>'}).join('');
+  document.querySelectorAll('#filters button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#filters button').forEach(function(x){x.classList.toggle('on',x===b)});var f=b.dataset.f;box.querySelectorAll('.vcard').forEach(function(c){c.classList.toggle('hide',f!=='all'&&c.dataset.k.split(' ').indexOf(f)<0)})})});
+  // cores
+  var C=[['#48AB33','Verde Chaqueños','Cor principal. Símbolo, til do Ñ, destaques e fundos de impacto.','72, 171, 51'],['#155B00','Verde Lavoura','Fundos e áreas de apoio, uniformes e peças institucionais.','21, 91, 0'],['#062C00','Verde Mata','Fundo escuro principal. Faz o verde e o branco ganharem força.','6, 44, 0'],['#101820','Grafite','Logotipo e textos sobre fundos claros. Pantone Black 6 C.','16, 24, 32'],['#FFFFFF','Branco','Logotipo e textos sobre os fundos verdes e escuros.','255, 255, 255'],['#B4E5AA','Verde Broto','Cor de apoio para o digital: detalhes, gráficos e rótulos.','180, 229, 170']];
+  document.getElementById('swatches').innerHTML=C.map(function(c){return '<div class="sw reveal" data-hex="'+c[0]+'"><div class="c" style="background:'+c[0]+'"><span>COPIAR</span></div><div class="i"><h4>'+c[1]+'</h4><p><b style="font-size:14px;letter-spacing:.06em">'+c[0]+'</b> · RGB '+c[3]+'</p><p style="margin-top:8px">'+c[2]+'</p></div></div>'}).join('');
+  var toast=document.getElementById('toast'),tt;
+  document.querySelectorAll('.sw').forEach(function(s){s.addEventListener('click',function(){var h=s.dataset.hex;function done(){toast.textContent=h+' copiado';toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},1600)}if(navigator.clipboard)navigator.clipboard.writeText(h).then(done,done);else done()})});
+  // âncoras do símbolo
+  var sym=document.getElementById('heroSym'),g=sym.querySelector('.anchors'),k=0;
+  sym.querySelectorAll('.pc').forEach(function(p,pi){var pts=p.getAttribute('points').trim().split(/\s+/).map(Number);for(var i=0;i<pts.length-2;i+=2){var r=document.createElementNS('http://www.w3.org/2000/svg','rect');r.setAttribute('class','an');r.setAttribute('x',pts[i]-5);r.setAttribute('y',pts[i+1]-5);r.setAttribute('width',10);r.setAttribute('height',10);r.style.transitionDelay=(pi*180+i*18)+'ms';g.appendChild(r)}});
+  var symTimer;
+  // animações (repetem sempre)
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');var t=id==='#topo'?document.body:document.querySelector(id);if(!t)return;e.preventDefault();id==='#topo'?scrollTo({top:0,behavior:'smooth'}):t.scrollIntoView({behavior:'smooth'})})});
+  document.querySelectorAll('.split').forEach(function(el){el.innerHTML=el.innerHTML.split(/([ \t\n\r]+)/).map(function(t){return /^[ \t\n\r]+$/.test(t)?' ':'<span class="w"><span>'+t+'</span></span>'}).join('');el.querySelectorAll('.w>span').forEach(function(s,i){s.style.transitionDelay=(i*45)+'ms'})});
+  document.querySelectorAll('.grid').forEach(function(gr){var n=0;[].forEach.call(gr.children,function(c){if(c.classList.contains('reveal'))c.style.transitionDelay=(n++%8*70)+'ms'})});
+  var mv=document.getElementById('mv');
+  var T=document.querySelectorAll('.split,.reveal,.draw,.clip,.sym');
+  function show(el){el.classList.add('in');if(el===sym){clearTimeout(symTimer);symTimer=setTimeout(function(){sym.classList.add('done')},2600)}if(el.contains(mv)){mv.play().catch(function(){})}}
+  function hide(el){el.classList.remove('in');if(el===sym){clearTimeout(symTimer);sym.classList.remove('done')}if(el.contains(mv)){mv.pause()}}
+  if(!('IntersectionObserver' in window)||reduce){T.forEach(show)}else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>=.12){if(!e.target.classList.contains('in'))show(e.target)}else if(!e.isIntersecting)hide(e.target)})},{threshold:[0,.12],rootMargin:'0px 0px -5% 0px'});T.forEach(function(t){io.observe(t)})}
+  var bar=document.getElementById('progress'),links=[].slice.call(document.querySelectorAll('.links a.pill')),secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  function onS(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;bar.style.width=(m>0?h.scrollTop/m*100:0)+'%';var c=-1;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<innerHeight*.4)c=i});links.forEach(function(a,i){a.classList.toggle('on',i===c)})}
+  addEventListener('scroll',onS,{passive:true});onS();
+})();
+</script>
+</body>
+</html>
